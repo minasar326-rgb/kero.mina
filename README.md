@@ -1,1 +1,1 @@
-# kero.mina
+# mina.wep
